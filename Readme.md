@@ -1,4 +1,4 @@
-# App
+# Client Server App
 Very simple client-server application demonstrating real-time communication, via a slider use.
 
 Example use cases of the slider :
